@@ -1,0 +1,227 @@
+/* ====== GLOBAL STYLES ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(270deg, #26716e 0%, #3d3665 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.login-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+/* ====== TEXT ====== */
+h2 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+  color: #1f1f1f;
+}
+
+.subtitle {
+  font-size: 0.93rem;
+  color: #6b7280;
+  margin-bottom: 25px;
+  font-weight: 405;
+}
+
+/* ====== FORM ELEMENTS ====== */
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #000;
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.btn.primary {
+  background-color: #1f1f1f;
+  color: #fff;
+  margin-bottom: 20px;
+  opacity: 0.9;
+  height: 45px;
+  font-weight: 400;
+}
+
+.btn.primary:hover {
+  opacity: 0.9;
+}
+
+.btn.secondary {
+  background: #f3f4f6;
+  color: #1f1f1f;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.btn.secondary .passkey {
+  width: 32px;
+  height: 32px;
+  margin-bottom: -10px;
+}
+
+/* ====== DIVIDER ====== */
+.divider {
+  text-align: center;
+  position: relative;
+  margin: 10px 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  width: 45%;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* ====== SOCIAL BUTTONS ====== */
+.social-login {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.social {
+  flex: 1;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 6px;
+  height: 45px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social:hover {
+  background: #e5e7eb;
+}
+
+    .google-colored-logo {
+        background: conic-gradient(
+            from -45deg,
+            #ea4335 110deg, /* Red */
+            #4285f4 90deg 180deg, /* Blue */
+            #34a853 180deg 270deg, /* Green */
+            #fbbc05 270deg /* Yellow */
+        ) 73% 55% / 150% 150% no-repeat;
+        -webkit-background-clip: text; /* For Webkit browsers */
+        background-clip: text;
+        color: transparent; /* Hide the default icon color */
+        -webkit-text-fill-color: transparent; /* For Webkit browsers */
+    }
+
+/* ====== FOOTER ====== */
+.footer-text {
+  font-size: 0.9rem;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.footer-text a {
+  color: #006eff;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+.legal {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  font-size: 0.85rem;
+}
+
+.legal a {
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.legal a:hover {
+  text-decoration: underline;
+}
+
+/* ====== RESPONSIVENESS ====== */
+@media (max-width: 480px) {
+  .login-box {
+    padding: 30px 20px;
+  }
+
+  .social-login {
+    flex-direction: column;
+  }
+
+  .social {
+    width: 100%;
+  }
+}
